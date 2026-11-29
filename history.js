@@ -386,6 +386,15 @@ const PODCAST_HISTORY = [
     "duration_min": 26.85,
     "video_file": "podcast_ep43_20261128_083348.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 44,
+    "topic": "Schluss mit 'Kein Problem!' – Wie du Hilfsbereitschaft souverän und lässig zeigst",
+    "date": "2026-11-29T08:28:12.214794",
+    "duration_sec": 1543.51,
+    "duration_min": 25.73,
+    "video_file": "podcast_ep44_20261129_080628.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
