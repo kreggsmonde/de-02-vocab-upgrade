@@ -395,6 +395,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.73,
     "video_file": "podcast_ep44_20261129_080628.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "Statt 'Ja, klar!' – Wie du Zustimmung und Einverständnis locker und authentisch zeigst",
+    "date": "2026-11-30T09:32:03.027915",
+    "duration_sec": 1470.93,
+    "duration_min": 24.52,
+    "video_file": "podcast_ep45_20261130_091437.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
