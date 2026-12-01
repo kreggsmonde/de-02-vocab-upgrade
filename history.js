@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.52,
     "video_file": "podcast_ep45_20261130_091437.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "Statt 'Ich bin dran schuld!' – Wenn's mal nicht deine Schuld ist: Lässige Ausreden & Schuldeingeständnisse",
+    "date": "2026-12-01T17:11:48.004078",
+    "duration_sec": 1374.6,
+    "duration_min": 22.91,
+    "video_file": "podcast_ep46_20261201_165052.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
