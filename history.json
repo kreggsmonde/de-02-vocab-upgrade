@@ -412,5 +412,14 @@
     "duration_min": 22.91,
     "video_file": "podcast_ep46_20261201_165052.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "Von 'Kein Plan' zu 'Ich hab da so 'ne Idee!': Kreative Problemlösungs-Skills auf Deutsch meistern",
+    "date": "2026-12-02T22:34:00.546622",
+    "duration_sec": 1373.71,
+    "duration_min": 22.9,
+    "video_file": "podcast_ep47_20261202_221337.mp4",
+    "platform": "None"
   }
 ]
