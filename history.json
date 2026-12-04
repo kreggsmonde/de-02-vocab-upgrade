@@ -421,5 +421,14 @@
     "duration_min": 22.9,
     "video_file": "podcast_ep47_20261202_221337.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "Coffee Culture Debates",
+    "date": "2026-12-04T01:52:54.820118",
+    "duration_sec": 1529.97,
+    "duration_min": 25.5,
+    "video_file": "podcast_ep48_20261204_013537.mp4",
+    "platform": "None"
   }
 ]
