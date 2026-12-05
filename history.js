@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.5,
     "video_file": "podcast_ep48_20261204_013537.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Schluss mit 'Ich bin nervös'! So sprichst du über Anspannung wie ein echter Profi",
+    "date": "2026-12-05T08:58:28.242779",
+    "duration_sec": 1467.45,
+    "duration_min": 24.46,
+    "video_file": "podcast_ep49_20261205_083710.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
