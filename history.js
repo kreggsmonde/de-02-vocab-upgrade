@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.46,
     "video_file": "podcast_ep49_20261205_083710.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "Statt 'Schlecht drauf': Wie du deine Laune & Gefühle auf Deutsch charmant erklärst",
+    "date": "2026-12-06T08:38:03.999637",
+    "duration_sec": 1509.98,
+    "duration_min": 25.17,
+    "video_file": "podcast_ep50_20261206_082241.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
