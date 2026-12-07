@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.17,
     "video_file": "podcast_ep50_20261206_082241.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "Tschüss 'Ich bin müde'! So sprichst du über Erschöpfung wie ein echter Profi",
+    "date": "2026-12-07T09:35:51.458027",
+    "duration_sec": 1588.17,
+    "duration_min": 26.47,
+    "video_file": "podcast_ep51_20261207_091233.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
