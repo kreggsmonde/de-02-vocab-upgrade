@@ -485,6 +485,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.36,
     "video_file": "podcast_ep54_20261210_145614.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "Schluss mit 'Wie geht's?': Die Kunst, echtes Interesse zu zeigen – Jenseits des Smalltalks",
+    "date": "2026-12-11T16:17:37.379551",
+    "duration_sec": 1573.64,
+    "duration_min": 26.23,
+    "video_file": "podcast_ep55_20261211_155705.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
