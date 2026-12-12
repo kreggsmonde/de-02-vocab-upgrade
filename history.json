@@ -493,5 +493,14 @@
     "duration_min": 26.23,
     "video_file": "podcast_ep55_20261211_155705.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "Von 'Hab keine Zeit!' zu 'Ich jongliere gerade wie ein Zirkusdirektor!' – Zeitmanagement-Slang",
+    "date": "2026-12-12T15:33:59.846900",
+    "duration_sec": 1391.57,
+    "duration_min": 23.19,
+    "video_file": "podcast_ep56_20261212_151216.mp4",
+    "platform": "None"
   }
 ]
