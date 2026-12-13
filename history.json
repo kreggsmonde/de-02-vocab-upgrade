@@ -502,5 +502,14 @@
     "duration_min": 23.19,
     "video_file": "podcast_ep56_20261212_151216.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "Foodie Confessions & Kitchen Disasters",
+    "date": "2026-12-13T14:16:29.742462",
+    "duration_sec": 1415.62,
+    "duration_min": 23.59,
+    "video_file": "podcast_ep57_20261213_135911.mp4",
+    "platform": "None"
   }
 ]
