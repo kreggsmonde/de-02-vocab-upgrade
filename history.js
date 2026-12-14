@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.59,
     "video_file": "podcast_ep57_20261213_135911.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "Tschüss 'Ich bin schlau'! So prahlst du mit Wissen wie ein echter Nerd – aber cool!",
+    "date": "2026-12-14T15:23:19.402964",
+    "duration_sec": 1729.89,
+    "duration_min": 28.83,
+    "video_file": "podcast_ep58_20261214_150151.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
