@@ -520,5 +520,14 @@
     "duration_min": 28.83,
     "video_file": "podcast_ep58_20261214_150151.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "Von 'Ist okay' zu 'Läuft wie geschmiert': Wie du positive Entwicklungen feierst",
+    "date": "2026-12-15T20:16:06.356517",
+    "duration_sec": 1407.26,
+    "duration_min": 23.45,
+    "video_file": "podcast_ep59_20261215_195449.mp4",
+    "platform": "None"
   }
 ]
