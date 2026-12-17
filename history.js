@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 26.16,
     "video_file": "podcast_ep60_20261216_115849.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "Schluss mit 'Ich bin gestresst!': Cooler Umgang mit Alltagsdruck auf Deutsch",
+    "date": "2026-12-17T07:06:30.295119",
+    "duration_sec": 1431.41,
+    "duration_min": 23.86,
+    "video_file": "podcast_ep61_20261217_064559.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
