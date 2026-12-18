@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.86,
     "video_file": "podcast_ep61_20261217_064559.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "Statt 'Keine Ahnung!' – Wie du zeigst, dass du mitdenkst und mitplanst",
+    "date": "2026-12-18T06:15:56.240634",
+    "duration_sec": 1642.78,
+    "duration_min": 27.38,
+    "video_file": "podcast_ep62_20261218_060026.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
