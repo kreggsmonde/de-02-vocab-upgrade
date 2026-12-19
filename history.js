@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 27.38,
     "video_file": "podcast_ep62_20261218_060026.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "Statt 'Ich bin sauer!' – So kommunizierst du Frust und Ärger charmant",
+    "date": "2026-12-19T06:03:44.568830",
+    "duration_sec": 1528.68,
+    "duration_min": 25.48,
+    "video_file": "podcast_ep63_20261219_054924.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
