@@ -565,5 +565,14 @@
     "duration_min": 25.48,
     "video_file": "podcast_ep63_20261219_054924.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "Friendship Green Flags & Red Flags",
+    "date": "2026-12-20T06:06:53.959614",
+    "duration_sec": 1535.3,
+    "duration_min": 25.59,
+    "video_file": "podcast_ep64_20261220_054652.mp4",
+    "platform": "None"
   }
 ]
