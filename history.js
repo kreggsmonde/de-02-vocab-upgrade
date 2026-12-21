@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.59,
     "video_file": "podcast_ep64_20261220_054652.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "The Nuance of Tone and Sarcasm",
+    "date": "2026-12-21T06:49:56.837789",
+    "duration_sec": 1532.88,
+    "duration_min": 25.55,
+    "video_file": "podcast_ep65_20261221_063800.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
