@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.55,
     "video_file": "podcast_ep65_20261221_063800.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "Von 'Ich bin platt!' zu 'Ich bin mega drauf!': Wie du deine Energielevel aufpeppst",
+    "date": "2026-12-22T07:32:43.581439",
+    "duration_sec": 1458.67,
+    "duration_min": 24.31,
+    "video_file": "podcast_ep66_20261222_071039.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
