@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.31,
     "video_file": "podcast_ep66_20261222_071039.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "Schluss mit 'Ich bin müde'! Die ultimative Upgrade-Liste für müde Seelen",
+    "date": "2026-12-23T07:07:19.323543",
+    "duration_sec": 1390.63,
+    "duration_min": 23.18,
+    "video_file": "podcast_ep67_20261223_064504.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
