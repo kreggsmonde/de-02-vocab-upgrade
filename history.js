@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.18,
     "video_file": "podcast_ep67_20261223_064504.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "Von 'Echt jetzt?!' zu 'Ich glaub, mein Hamster bohnert!': Deutsch für Überraschung & Unglauben meistern",
+    "date": "2026-12-24T07:16:32.706605",
+    "duration_sec": 1480.03,
+    "duration_min": 24.67,
+    "video_file": "podcast_ep68_20261224_065416.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
