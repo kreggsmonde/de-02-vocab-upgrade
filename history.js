@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.67,
     "video_file": "podcast_ep68_20261224_065416.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "Von 'Ich hab Hunger!' zu 'Mir knurrt der Magen wie ein Grizzly!' – Essensgelüste der Extraklasse",
+    "date": "2026-12-25T07:31:45.593288",
+    "duration_sec": 1543.03,
+    "duration_min": 25.72,
+    "video_file": "podcast_ep69_20261225_071241.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
