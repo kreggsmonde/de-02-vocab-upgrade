@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.72,
     "video_file": "podcast_ep69_20261225_071241.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "Von 'Ich bin kaputt' zu 'Ich bin am Start!': Energie & Motivation auf Hochtouren",
+    "date": "2026-12-26T07:10:06.699337",
+    "duration_sec": 1449.91,
+    "duration_min": 24.17,
+    "video_file": "podcast_ep70_20261226_065222.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
