@@ -637,5 +637,14 @@
     "duration_min": 26.38,
     "video_file": "podcast_ep71_20261227_064400.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "Von 'Das ist gut' zu 'Das knallt!': Lobeshymnen & Komplimente, die Eindruck machen",
+    "date": "2026-12-28T07:48:06.249738",
+    "duration_sec": 1452.36,
+    "duration_min": 24.21,
+    "video_file": "podcast_ep72_20261228_073456.mp4",
+    "platform": "None"
   }
 ]
