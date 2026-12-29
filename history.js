@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.21,
     "video_file": "podcast_ep72_20261228_073456.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "Schluss mit 'Kann nicht'! Wie du um Erlaubnis bittest, ohne dich klein zu machen",
+    "date": "2026-12-29T08:06:16.838415",
+    "duration_sec": 1500.69,
+    "duration_min": 25.01,
+    "video_file": "podcast_ep73_20261229_074856.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
