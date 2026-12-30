@@ -655,5 +655,14 @@
     "duration_min": 25.01,
     "video_file": "podcast_ep73_20261229_074856.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "Tschüss 'Ich bin beschäftigt'! Wie du sagst, dass du Zeit hast, ohne zu lügen",
+    "date": "2026-12-30T07:51:05.448889",
+    "duration_sec": 1607.88,
+    "duration_min": 26.8,
+    "video_file": "podcast_ep74_20261230_072908.mp4",
+    "platform": "None"
   }
 ]
