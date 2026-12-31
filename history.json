@@ -664,5 +664,14 @@
     "duration_min": 26.8,
     "video_file": "podcast_ep74_20261230_072908.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "Statt 'Ich bin begeistert!' – Begeisterung und Lob auf Deutsch, das wirklich knallt",
+    "date": "2026-12-31T07:45:57.367734",
+    "duration_sec": 1553.16,
+    "duration_min": 25.89,
+    "video_file": "podcast_ep75_20261231_073254.mp4",
+    "platform": "None"
   }
 ]
