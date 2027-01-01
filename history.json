@@ -673,5 +673,14 @@
     "duration_min": 25.89,
     "video_file": "podcast_ep75_20261231_073254.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "Von 'Das ist langweilig' zu 'Das hat Tiefgang!': Faszination & Tiefgründige Gespräche meistern",
+    "date": "2027-01-01T08:00:14.762657",
+    "duration_sec": 1639.61,
+    "duration_min": 27.33,
+    "video_file": "podcast_ep76_20270101_074620.mp4",
+    "platform": "None"
   }
 ]
