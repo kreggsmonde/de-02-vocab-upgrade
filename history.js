@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 27.33,
     "video_file": "podcast_ep76_20270101_074620.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "Von 'Ist egal' zu 'Ich steh dahinter!': Haltung zeigen, wenn's drauf ankommt",
+    "date": "2027-01-02T07:38:28.700904",
+    "duration_sec": 1544.69,
+    "duration_min": 25.74,
+    "video_file": "podcast_ep77_20270102_072206.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
